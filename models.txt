@@ -1,0 +1,9 @@
+deepseek/deepseek-chat
+qwen/qwen-2.5-72b-instruct
+mistralai/mixtral-8x22b-instruct
+cohere/command-r-plus
+meta-llama/llama-4-scout
+meta-llama/llama-4-maverick
+meta-llama/llama-3.1-405b-instruct
+x-ai/grok-4.1-fast
+x-ai/grok-4-fasta
